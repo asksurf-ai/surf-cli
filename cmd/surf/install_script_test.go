@@ -133,6 +133,9 @@ func TestInstallScriptDownloadsFromFloor(t *testing.T) {
 // target: a target with a newline is an unknown version, not the version on
 // its first line.
 func TestInstallScriptRefusesLatestOlderThanInstalled(t *testing.T) {
+	if runtime.GOOS == "windows" {
+		t.Skip("install.sh is a POSIX shell script")
+	}
 	tests := map[string]struct {
 		installed, latest string
 		refused, note     bool
