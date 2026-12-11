@@ -17,9 +17,6 @@ on update from GitHub Releases and check what they download.
 Binaries come from [GitHub Releases](https://github.com/asksurf-ai/surf-cli/releases).
 surf installs to `~/.local/bin`; no sudo required.
 
-> The commands below work once v1.0.12, the first release published this way,
-> is out. Until then the release pages do not have these files.
-
 ### Verified install (recommended)
 
 With the [GitHub CLI](https://cli.github.com/) (`gh`) signed in, download a
