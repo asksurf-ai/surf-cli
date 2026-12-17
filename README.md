@@ -199,7 +199,7 @@ Configuration is stored in `~/.surf/`.
 
 ## Development
 
-**Prerequisites:** Go 1.26.11 or newer (the version in `go.mod`)
+**Prerequisites:** Go 1.26.12 or newer (the version in `go.mod`)
 
 ### Local development
 
